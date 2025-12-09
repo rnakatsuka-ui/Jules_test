@@ -1,0 +1,25 @@
+#game-board {
+  display: grid;
+  grid-template-columns: repeat(4, 100px);
+  grid-gap: 10px;
+}
+
+.card {
+  width: 100px;
+  height: 100px;
+  background-color: #ccc;
+  cursor: pointer;
+  color: black;
+  font-size: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card.flipped {
+  background-color: #fff;
+}
+
+.card.matched {
+  background-color: #90ee90;
+}
