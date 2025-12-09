@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>在庫サマリー - 在庫管理システム</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>在庫管理システム</h1>
+            <nav id="main-nav"></nav>
+        </header>
+        <main>
+            <h2>在庫サマリー</h2>
+            <div class="controls">
+                <input type="text" id="search-keyword" placeholder="キーワードで検索...">
+                <label>
+                    <input type="checkbox" id="filter-important"> 重要商品のみ
+                </label>
+                <button id="search-btn" class="btn">検索</button>
+            </div>
+            <table class="summary-table">
+                <thead>
+                    <tr>
+                        <th>SKU</th>
+                        <th>品名</th>
+                        <th>カテゴリ</th>
+                        <th>在庫数</th>
+                        <th>安全在庫数</th>
+                        <th>状態</th>
+                    </tr>
+                </thead>
+                <tbody id="summary-tbody">
+                    <!-- Data will be populated by JavaScript -->
+                </tbody>
+            </table>
+        </main>
+    </div>
+    <script src="js/auth.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/summary.js"></script>
+</body>
+</html>
