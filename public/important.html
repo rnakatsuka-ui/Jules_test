@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>重要商品設定 - 在庫管理システム</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>在庫管理システム</h1>
+            <nav id="main-nav"></nav>
+        </header>
+        <main>
+            <h2>重要商品設定</h2>
+            <div class="form-container">
+                <form id="important-form">
+                    <div class="form-group">
+                        <label for="sku">商品SKU</label>
+                        <input type="text" id="sku" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="safety-stock">安全在庫数</label>
+                        <input type="number" id="safety-stock" min="0" required>
+                    </div>
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" id="is-important">
+                            重要商品に設定する
+                        </label>
+                    </div>
+                    <button type="submit" class="btn">設定</button>
+                </form>
+                <p id="message-area"></p>
+            </div>
+        </main>
+    </div>
+    <script src="js/auth.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/important.js"></script>
+</body>
+</html>
